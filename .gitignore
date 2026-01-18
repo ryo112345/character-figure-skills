@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Browser data (contains sensitive info)
+browser-data/
+
+# Output directories
+output/
+downloads/
+
+# OS files
+.DS_Store
