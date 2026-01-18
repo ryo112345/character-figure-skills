@@ -1,0 +1,13 @@
+{
+  "name": "x-image-scraper",
+  "version": "1.0.0",
+  "description": "X (Twitter) image scraper using Playwright",
+  "scripts": {
+    "login": "node scripts/login-x.js",
+    "scrape": "node scripts/scrape-images.js",
+    "postinstall": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  }
+}
